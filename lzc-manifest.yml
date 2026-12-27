@@ -8,8 +8,8 @@ application:
 services:
   ting-reader:
     # dqsq2e2/ting-reader:1.0.2
-    # upstream: dqsq2e2/ting-reader:2.0.9
-    image: registry.lazycat.cloud/czyt/dqsq2e2/ting-reader:b23be48fe9281107
+    # upstream: dqsq2e2/ting-reader:2.1.0
+    image: registry.lazycat.cloud/czyt/dqsq2e2/ting-reader:47ec4bdf2aa5b776
     environment:
       - RUST_LOG=info
       - TING_SERVER__HOST=0.0.0.0
